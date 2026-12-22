@@ -1,0 +1,250 @@
+{
+  "id": "vijayawada_ap",
+  "name": "Vijayawada Urban & Riverine Flood",
+  "short_name": "Vijayawada, AP",
+  "state": "Andhra Pradesh",
+  "district": "NTR District",
+  "region_type": "Urban + Riverine Basin",
+  "center": { "lat": 16.512, "lng": 80.635 },
+  "zoom": 13,
+  "bbox": [16.465, 80.575, 16.565, 80.705],
+  "summary": "Controlled demonstration scenario modeling intense Krishna River discharge and Budameru drain overflow impacting low-lying urban settlements in Vijayawada.",
+  "historical_context": "Informed by general geographic characteristics of Krishna River & Budameru urban flooding in NTR District (not a live alert or official event reconstruction).",
+  "flood_stage": 1,
+  "sar_acquisition_label": "SYNTHETIC C-BAND VV SAR DEMO RASTER (No live Sentinel-1 pass claimed)",
+  "uncertainty_lambda": 0.35,
+  "is_demo": true,
+  "nodes": [
+    { "id": "B1", "name": "NDRF Base (Bhavanipuram)", "node_type": "base", "lat": 16.526, "lng": 80.588, "elevation_m": 24, "metadata": { "agency": "Simulated NDRF/SDRF Staging" } },
+    { "id": "B2", "name": "Autonagar Relief Depot", "node_type": "base", "lat": 16.498, "lng": 80.678, "elevation_m": 21, "metadata": { "agency": "Simulated District Supply Hub" } },
+    { "id": "B3", "name": "Gunadala Staging Point", "node_type": "base", "lat": 16.524, "lng": 80.668, "elevation_m": 26, "metadata": { "agency": "Simulated Fire & Medical Post" } },
+    { "id": "Z1", "name": "Singh Nagar", "node_type": "zone", "lat": 16.540, "lng": 80.625, "elevation_m": 12 },
+    { "id": "Z2", "name": "Ajit Singh Nagar", "node_type": "zone", "lat": 16.535, "lng": 80.646, "elevation_m": 13 },
+    { "id": "Z3", "name": "Krishna Lanka", "node_type": "zone", "lat": 16.495, "lng": 80.622, "elevation_m": 11 },
+    { "id": "Z4", "name": "Ibrahimpatnam Ferry Belt", "node_type": "zone", "lat": 16.519, "lng": 80.562, "elevation_m": 12 },
+    { "id": "Z5", "name": "Payakapuram Lowland", "node_type": "zone", "lat": 16.548, "lng": 80.661, "elevation_m": 13 },
+    { "id": "H1", "name": "Govt General Hospital (GGH)", "node_type": "hospital", "lat": 16.517, "lng": 80.671, "elevation_m": 22, "capacity": 450 },
+    { "id": "H2", "name": "Vijayawada Central Hospital", "node_type": "hospital", "lat": 16.508, "lng": 80.645, "elevation_m": 19, "capacity": 280 },
+    { "id": "S1", "name": "Indira Gandhi Stadium Shelter", "node_type": "shelter", "lat": 16.501, "lng": 80.637, "elevation_m": 20, "capacity": 1200 },
+    { "id": "S2", "name": "Siddhartha College Shelter", "node_type": "shelter", "lat": 16.505, "lng": 80.661, "elevation_m": 21, "capacity": 850 },
+    { "id": "J1", "name": "Prakasam Barrage North", "node_type": "junction", "lat": 16.507, "lng": 80.606, "elevation_m": 16 },
+    { "id": "J2", "name": "Benz Circle Junction", "node_type": "junction", "lat": 16.497, "lng": 80.654, "elevation_m": 19 },
+    { "id": "J3", "name": "Eluru Canal Crossing", "node_type": "junction", "lat": 16.523, "lng": 80.638, "elevation_m": 17 }
+  ],
+  "edges": [
+    { "id": "E1", "name": "Budameru Canal Causeway", "source": "B1", "target": "Z1", "distance_km": 4.2, "base_speed_kmh": 34, "elevation_m": 14, "road_type": "causeway", "is_bridge": true, "status": "flood_adjacent", "flood_overlap_ratio": 0.25, "risk_factor": 0.35, "status_note": "Low embankment adjacent to Budameru overflow channel" },
+    { "id": "E2", "name": "Prakasam Barrage Rd", "source": "B1", "target": "J1", "distance_km": 2.8, "base_speed_kmh": 38, "elevation_m": 16, "road_type": "arterial", "is_bridge": true, "status": "open", "flood_overlap_ratio": 0.05, "risk_factor": 0.15 },
+    { "id": "E3", "name": "Ibrahimpatnam Link Rd", "source": "B1", "target": "Z4", "distance_km": 3.0, "base_speed_kmh": 36, "elevation_m": 15, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.1, "risk_factor": 0.2 },
+    { "id": "E4", "name": "Krishna Lanka Embankment", "source": "J1", "target": "Z3", "distance_km": 2.4, "base_speed_kmh": 28, "elevation_m": 13, "road_type": "embankment", "is_bridge": false, "status": "flood_adjacent", "flood_overlap_ratio": 0.3, "risk_factor": 0.38 },
+    { "id": "E5", "name": "MG Road (Bandar Rd)", "source": "J1", "target": "H2", "distance_km": 4.4, "base_speed_kmh": 35, "elevation_m": 19, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.08 },
+    { "id": "E6", "name": "NH-16 Inner Ring North", "source": "Z1", "target": "Z2", "distance_km": 2.5, "base_speed_kmh": 36, "elevation_m": 15, "road_type": "ring_road", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.12, "risk_factor": 0.22 },
+    { "id": "E7", "name": "Singh Nagar–Eluru Rd", "source": "Z1", "target": "J3", "distance_km": 2.4, "base_speed_kmh": 30, "elevation_m": 16, "road_type": "secondary", "is_bridge": false, "status": "congested", "flood_overlap_ratio": 0.15, "risk_factor": 0.25 },
+    { "id": "E8", "name": "Ajit Singh–Eluru Link", "source": "Z2", "target": "J3", "distance_km": 1.8, "base_speed_kmh": 32, "elevation_m": 16, "road_type": "secondary", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.08, "risk_factor": 0.18 },
+    { "id": "E9", "name": "Payakapuram Bypass", "source": "Z2", "target": "Z5", "distance_km": 2.3, "base_speed_kmh": 34, "elevation_m": 15, "road_type": "secondary", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.1, "risk_factor": 0.2 },
+    { "id": "E10", "name": "Gunadala–Payakapuram Rd", "source": "B3", "target": "Z5", "distance_km": 2.9, "base_speed_kmh": 35, "elevation_m": 18, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.05, "risk_factor": 0.12 },
+    { "id": "E11", "name": "Gunadala–Eluru Feeder", "source": "B3", "target": "J3", "distance_km": 3.2, "base_speed_kmh": 36, "elevation_m": 19, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.08 },
+    { "id": "E12", "name": "Gunadala–GGH Access", "source": "B3", "target": "H1", "distance_km": 1.0, "base_speed_kmh": 40, "elevation_m": 22, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.04 },
+    { "id": "E13", "name": "Autonagar–Benz Circle NH-65", "source": "B2", "target": "J2", "distance_km": 2.7, "base_speed_kmh": 42, "elevation_m": 20, "road_type": "highway", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.06 },
+    { "id": "E14", "name": "Autonagar–GGH Link", "source": "B2", "target": "H1", "distance_km": 2.3, "base_speed_kmh": 40, "elevation_m": 21, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.06 },
+    { "id": "E15", "name": "Benz Circle–Stadium Rd", "source": "J2", "target": "S1", "distance_km": 2.0, "base_speed_kmh": 36, "elevation_m": 20, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E16", "name": "Stadium–Krishna Lanka Rd", "source": "S1", "target": "Z3", "distance_km": 1.8, "base_speed_kmh": 28, "elevation_m": 15, "road_type": "secondary", "is_bridge": false, "status": "congested", "flood_overlap_ratio": 0.2, "risk_factor": 0.26 },
+    { "id": "E17", "name": "Benz Circle–Siddhartha Rd", "source": "J2", "target": "S2", "distance_km": 1.3, "base_speed_kmh": 38, "elevation_m": 21, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E18", "name": "Siddhartha–GGH Corridor", "source": "S2", "target": "H1", "distance_km": 1.8, "base_speed_kmh": 38, "elevation_m": 21, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E19", "name": "Central Hosp–Eluru Rd", "source": "H2", "target": "J3", "distance_km": 2.0, "base_speed_kmh": 32, "elevation_m": 18, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.04, "risk_factor": 0.1 },
+    { "id": "E20", "name": "Central Hosp–Stadium Rd", "source": "H2", "target": "S1", "distance_km": 1.2, "base_speed_kmh": 34, "elevation_m": 20, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E21", "name": "NH-16 West Bypass", "source": "B1", "target": "J3", "distance_km": 5.9, "base_speed_kmh": 36, "elevation_m": 21, "road_type": "highway", "is_bridge": true, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.08 },
+    { "id": "E22", "name": "Riverfront Ferry Detour", "source": "Z4", "target": "J1", "distance_km": 5.1, "base_speed_kmh": 24, "elevation_m": 12, "road_type": "secondary", "is_bridge": false, "status": "flood_adjacent", "flood_overlap_ratio": 0.35, "risk_factor": 0.42 }
+  ],
+  "flood_polygons": [
+    {
+      "id": "FP1",
+      "name": "Budameru North Basin Overflow",
+      "severity": "critical",
+      "stage": 1,
+      "depth_m_est": 1.6,
+      "confidence": 0.86,
+      "coordinates": [
+        [80.612, 16.533], [80.625, 16.548], [80.648, 16.546], [80.665, 16.554],
+        [80.671, 16.542], [80.652, 16.530], [80.626, 16.526], [80.612, 16.533]
+      ]
+    },
+    {
+      "id": "FP2",
+      "name": "Krishna Lanka South Bank Inundation",
+      "severity": "severe",
+      "stage": 1,
+      "depth_m_est": 1.2,
+      "confidence": 0.82,
+      "coordinates": [
+        [80.602, 16.501], [80.615, 16.499], [80.630, 16.496], [80.634, 16.486],
+        [80.613, 16.484], [80.598, 16.492], [80.602, 16.501]
+      ]
+    },
+    {
+      "id": "FP3",
+      "name": "Ibrahimpatnam Western Backwater",
+      "severity": "moderate",
+      "stage": 1,
+      "depth_m_est": 0.8,
+      "confidence": 0.78,
+      "coordinates": [
+        [80.553, 16.523], [80.568, 16.526], [80.576, 16.515], [80.565, 16.508],
+        [80.550, 16.514], [80.553, 16.523]
+      ]
+    },
+    {
+      "id": "FP4",
+      "name": "Stage-2 Expansion: Central Lowlands",
+      "severity": "severe",
+      "stage": 2,
+      "depth_m_est": 1.1,
+      "confidence": 0.71,
+      "coordinates": [
+        [80.622, 16.530], [80.642, 16.531], [80.648, 16.518], [80.629, 16.514],
+        [80.618, 16.521], [80.622, 16.530]
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "id": "Z1",
+      "name": "Singh Nagar",
+      "node_id": "Z1",
+      "lat": 16.540,
+      "lng": 80.625,
+      "severity": "critical",
+      "base_population": 14800,
+      "exposed_ratio": 0.54,
+      "base_demand": 220,
+      "priority": 5,
+      "vulnerable_ratio": 0.34,
+      "uncertainty": 0.24,
+      "isolation_index": 0.45,
+      "terrain": "urban",
+      "preferred_types": ["boat", "rescue_team", "medical_unit"],
+      "description": "High-density low-lying residential wards adjacent to Budameru overflow."
+    },
+    {
+      "id": "Z2",
+      "name": "Ajit Singh Nagar",
+      "node_id": "Z2",
+      "lat": 16.535,
+      "lng": 80.646,
+      "severity": "high",
+      "base_population": 11200,
+      "exposed_ratio": 0.42,
+      "base_demand": 150,
+      "priority": 4,
+      "vulnerable_ratio": 0.28,
+      "uncertainty": 0.18,
+      "isolation_index": 0.32,
+      "terrain": "urban",
+      "preferred_types": ["rescue_team", "supply_unit", "boat"],
+      "description": "Floodwater accumulation across arterial lanes requiring evacuation and food/water support."
+    },
+    {
+      "id": "Z3",
+      "name": "Krishna Lanka",
+      "node_id": "Z3",
+      "lat": 16.495,
+      "lng": 80.622,
+      "severity": "critical",
+      "base_population": 9600,
+      "exposed_ratio": 0.48,
+      "base_demand": 165,
+      "priority": 5,
+      "vulnerable_ratio": 0.36,
+      "uncertainty": 0.22,
+      "isolation_index": 0.40,
+      "terrain": "riverine",
+      "preferred_types": ["boat", "rescue_team", "medical_unit"],
+      "description": "Riverbank settlement vulnerable to sustained high spillway discharge."
+    },
+    {
+      "id": "Z4",
+      "name": "Ibrahimpatnam Ferry Belt",
+      "node_id": "Z4",
+      "lat": 16.519,
+      "lng": 80.562,
+      "severity": "high",
+      "base_population": 5400,
+      "exposed_ratio": 0.38,
+      "base_demand": 110,
+      "priority": 3,
+      "vulnerable_ratio": 0.30,
+      "uncertainty": 0.32,
+      "isolation_index": 0.68,
+      "terrain": "riverine",
+      "preferred_types": ["boat", "supply_unit"],
+      "description": "Semi-isolated riverfront hamlet with sparse SAR confirmation and limited road ingress."
+    },
+    {
+      "id": "Z5",
+      "name": "Payakapuram Lowland",
+      "node_id": "Z5",
+      "lat": 16.548,
+      "lng": 80.661,
+      "severity": "moderate",
+      "base_population": 7800,
+      "exposed_ratio": 0.30,
+      "base_demand": 95,
+      "priority": 3,
+      "vulnerable_ratio": 0.22,
+      "uncertainty": 0.20,
+      "isolation_index": 0.28,
+      "terrain": "urban",
+      "preferred_types": ["medical_unit", "supply_unit", "rescue_team"],
+      "description": "Peripheral urban pocket requiring preventive medical screening and relief distribution."
+    }
+  ],
+  "resources": [
+    { "id": "R1", "name": "NDRF Boat Squad Alpha", "resource_type": "boat", "capacity": 180, "speed_factor": 1.05, "available": true, "base_node_id": "B1", "home_label": "Bhavanipuram Base", "compatible_terrains": ["urban", "riverine", "island"] },
+    { "id": "R2", "name": "Rescue Team Bravo", "resource_type": "rescue_team", "capacity": 150, "speed_factor": 1.0, "available": true, "base_node_id": "B1", "home_label": "Bhavanipuram Base", "compatible_terrains": ["urban", "riverine"] },
+    { "id": "R3", "name": "SDRF Boat Unit Charlie", "resource_type": "boat", "capacity": 165, "speed_factor": 0.98, "available": true, "base_node_id": "B2", "home_label": "Autonagar Depot", "compatible_terrains": ["urban", "riverine", "island"] },
+    { "id": "R4", "name": "Rapid Medical Unit Delta", "resource_type": "medical_unit", "capacity": 120, "speed_factor": 1.12, "available": true, "base_node_id": "B3", "home_label": "Gunadala Post", "compatible_terrains": ["urban", "riverine"] },
+    { "id": "R5", "name": "Relief Supply Convoy Echo", "resource_type": "supply_unit", "capacity": 140, "speed_factor": 0.92, "available": true, "base_node_id": "B2", "home_label": "Autonagar Depot", "compatible_terrains": ["urban"] },
+    { "id": "R6", "name": "Swift Water Team Foxtrot", "resource_type": "rescue_team", "capacity": 130, "speed_factor": 1.08, "available": true, "base_node_id": "B3", "home_label": "Gunadala Post", "compatible_terrains": ["urban", "riverine"] }
+  ],
+  "disruption_presets": [
+    {
+      "id": "p_block_budameru",
+      "label": "Block Budameru Canal Causeway",
+      "description": "Simulates structural debris / embankment breach closing the primary direct corridor from Bhavanipuram Base to Singh Nagar.",
+      "action_type": "block_road",
+      "payload": { "edge_id": "E1", "note": "Field report: Causeway submerged & impassable (SIMULATED)" }
+    },
+    {
+      "id": "p_block_embankment",
+      "label": "Block Krishna Lanka Embankment",
+      "description": "Marks the western approach to Krishna Lanka blocked, forcing rerouting via Benz Circle & Stadium Rd.",
+      "action_type": "block_road",
+      "payload": { "edge_id": "E4", "note": "Field report: Embankment breach barrier (SIMULATED)" }
+    },
+    {
+      "id": "p_stage2_flood",
+      "label": "Expand Flood to Stage 2",
+      "description": "Activates Stage-2 flood polygon across central lowlands, raising demand & uncertainty in Singh Nagar and Ajit Singh Nagar.",
+      "action_type": "expand_flood",
+      "payload": { "stage": 2 }
+    },
+    {
+      "id": "p_compound_crisis",
+      "label": "Compound Disruption (Causeway + Surge + Unit Down)",
+      "description": "Blocks Budameru Causeway, surges demand in Krishna Lanka by +40%, and takes Rescue Team Bravo temporarily offline.",
+      "action_type": "compound",
+      "payload": {
+        "block_edges": ["E1"],
+        "demand_surge": { "zone_id": "Z3", "delta": 65 },
+        "offline_resources": ["R2"]
+      }
+    }
+  ],
+  "datasets": [
+    { "id": "DS1", "category": "Satellite Imagery", "source": "Copernicus Data Space (Reference Schema)", "dataset_name": "Sentinel-1 C-Band VV SAR Demo Pair", "data_type": "Synthetic GeoGrid (dB)", "timestamp": "Demo Baseline (Not Live)", "provenance": "SIMULATED", "processing_status": "Otsu/Log-Ratio Change Detection Executed", "reliability_score": 0.78, "limitations": "Controlled synthetic radar backscatter raster used for offline Hackathon Demo Mode; replace with live Sentinel-1 GRD GeoTIFF for operational use.", "url": "https://dataspace.copernicus.eu/" },
+    { "id": "DS2", "category": "Optical Context", "source": "Copernicus Sentinel-2 (Planned Adapter)", "dataset_name": "Cloud-Free Optical Land Cover Reference", "data_type": "Metadata Schema", "timestamp": "Pending Live Connector", "provenance": "REAL", "processing_status": "Catalogued (Optical Unavailable in Cloud Cover)", "reliability_score": 0.65, "limitations": "Monsoon cloud cover routinely obscures optical imagery; SAR remains the primary flood layer.", "url": "https://dataspace.copernicus.eu/" },
+    { "id": "DS3", "category": "Indian Reference", "source": "ISRO NRSC / Bhuvan Disaster Portal", "dataset_name": "Flood Hazard & NDEM Reference Context", "data_type": "External Reference", "timestamp": "Reference Only", "provenance": "REAL", "processing_status": "Documented (No Live API Connection)", "reliability_score": 0.90, "limitations": "ASTRA-RESQ is not officially linked to ISRO Bhuvan or NDMA feeds.", "url": "https://bhuvan.nrsc.gov.in/" },
+    { "id": "DS4", "category": "Road Network", "source": "OpenStreetMap / Regional Tactical Graph", "dataset_name": "Vijayawada Arterial & Bridge Network (15 nodes, 22 links)", "data_type": "GeoJSON / NetworkX Graph", "timestamp": "Demo Snapshot", "provenance": "SIMULATED", "processing_status": "Validated & Routable", "reliability_score": 0.80, "limitations": "Simplified tactical graph modeled on real corridor names; excludes minor residential alleys.", "url": "https://www.openstreetmap.org/" },
+    { "id": "DS5", "category": "Elevation & Terrain", "source": "Copernicus DEM / SRTM Reference", "dataset_name": "Node Elevation Estimates (m MSL)", "data_type": "Scalar Reference Attributes", "timestamp": "Demo Snapshot", "provenance": "ESTIMATED", "processing_status": "Applied to Road Risk Weighting", "reliability_score": 0.74, "limitations": "Point approximations; high-resolution LiDAR/DEM raster required for micro-drainage modeling." },
+    { "id": "DS6", "category": "Emergency Resources", "source": "Demo Coordinator Input", "dataset_name": "Boats, Rescue Teams, Medical & Supply Units", "data_type": "Structured JSON", "timestamp": "Editable Live in Session", "provenance": "USER-REPORTED", "processing_status": "Active in QUBO Constraints", "reliability_score": 0.85, "limitations": "Simulated unit capacities; update with actual district roster before any field exercise." }
+  ]
+}

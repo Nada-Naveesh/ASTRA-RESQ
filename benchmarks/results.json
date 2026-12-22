@@ -1,0 +1,337 @@
+{
+  "generated_at": "2026-12-22T18:25:01.566774+00:00",
+  "disclaimer": "Controlled simulated demo scenarios + noise-free Qiskit AerSimulator. No quantum advantage claimed.",
+  "exp_a_initial_allocation": [
+    {
+      "scenario": "vijayawada_ap",
+      "p_layers": 1,
+      "qubits": 12,
+      "circuit_depth": 15,
+      "qaoa_obj_mean": 9.879,
+      "qaoa_obj_best": 9.344,
+      "classical_obj": 9.344,
+      "mean_gap_pct": 5.73,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 105.8,
+      "classical_rt_ms": 12.1
+    },
+    {
+      "scenario": "vijayawada_ap",
+      "p_layers": 2,
+      "qubits": 12,
+      "circuit_depth": 22,
+      "qaoa_obj_mean": 14.443,
+      "qaoa_obj_best": 9.344,
+      "classical_obj": 9.344,
+      "mean_gap_pct": 54.57,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 117.7,
+      "classical_rt_ms": 12.1
+    },
+    {
+      "scenario": "chennai_tn",
+      "p_layers": 1,
+      "qubits": 12,
+      "circuit_depth": 16,
+      "qaoa_obj_mean": 17.3,
+      "qaoa_obj_best": 15.758,
+      "classical_obj": 15.758,
+      "mean_gap_pct": 9.79,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 97.0,
+      "classical_rt_ms": 9.0
+    },
+    {
+      "scenario": "chennai_tn",
+      "p_layers": 2,
+      "qubits": 12,
+      "circuit_depth": 23,
+      "qaoa_obj_mean": 21.484,
+      "qaoa_obj_best": 15.758,
+      "classical_obj": 15.758,
+      "mean_gap_pct": 36.34,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 124.2,
+      "classical_rt_ms": 8.8
+    },
+    {
+      "scenario": "assam_brahmaputra",
+      "p_layers": 1,
+      "qubits": 12,
+      "circuit_depth": 15,
+      "qaoa_obj_mean": 14.632,
+      "qaoa_obj_best": 14.632,
+      "classical_obj": 14.632,
+      "mean_gap_pct": 0.0,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 102.7,
+      "classical_rt_ms": 8.3
+    },
+    {
+      "scenario": "assam_brahmaputra",
+      "p_layers": 2,
+      "qubits": 12,
+      "circuit_depth": 22,
+      "qaoa_obj_mean": 19.859,
+      "qaoa_obj_best": 19.391,
+      "classical_obj": 14.632,
+      "mean_gap_pct": 35.72,
+      "feasible_seeds": "3/3",
+      "qaoa_rt_ms_mean": 119.8,
+      "classical_rt_ms": 8.2
+    }
+  ],
+  "exp_b_road_disruption": [
+    {
+      "scenario": "vijayawada_ap",
+      "disruption": "Block Budameru Canal Causeway",
+      "changed_units": 1,
+      "added_units": 0,
+      "removed_units": 0,
+      "delta_cov_pct": 0.0,
+      "delta_eta_min": 0.5,
+      "delta_fairness": 0.0,
+      "violations": 0
+    },
+    {
+      "scenario": "chennai_tn",
+      "disruption": "Block Vijayanagar\u2013Velachery Core",
+      "changed_units": 1,
+      "added_units": 0,
+      "removed_units": 0,
+      "delta_cov_pct": 0.0,
+      "delta_eta_min": 3.2,
+      "delta_fairness": 0.0,
+      "violations": 0
+    },
+    {
+      "scenario": "assam_brahmaputra",
+      "disruption": "Block Saraighat Bridge Corridor",
+      "changed_units": 0,
+      "added_units": 0,
+      "removed_units": 0,
+      "delta_cov_pct": 0.8,
+      "delta_eta_min": 0.0,
+      "delta_fairness": 0.001,
+      "violations": 0
+    }
+  ],
+  "exp_c_flood_escalation": [
+    {
+      "scenario": "vijayawada_ap",
+      "stage1_area_km2": 19.16,
+      "stage2_area_km2": 23.44,
+      "stage1_iou": 0.714,
+      "stage1_unmet": 31,
+      "stage2_unmet": 103,
+      "stage1_cov_pct": 96.1,
+      "stage2_cov_pct": 88.7
+    },
+    {
+      "scenario": "chennai_tn",
+      "stage1_area_km2": 17.21,
+      "stage2_area_km2": 19.97,
+      "stage1_iou": 0.676,
+      "stage1_unmet": 115,
+      "stage2_unmet": 196,
+      "stage1_cov_pct": 86.2,
+      "stage2_cov_pct": 79.3
+    },
+    {
+      "scenario": "assam_brahmaputra",
+      "stage1_area_km2": 45.56,
+      "stage2_area_km2": 57.27,
+      "stage1_iou": 0.752,
+      "stage1_unmet": 67,
+      "stage2_unmet": 297,
+      "stage1_cov_pct": 90.5,
+      "stage2_cov_pct": 65.3
+    }
+  ],
+  "exp_d_fairness_sweep_assam": {
+    "scenario_id": "assam_brahmaputra",
+    "points": [
+      {
+        "delta_fairness": 0.0,
+        "jains_fairness_index": 0.986,
+        "min_isolated_coverage_pct": 71.9,
+        "avg_response_time_min": 17.3,
+        "coverage_pct": 90.5,
+        "unmet_demand": 67,
+        "objective_value": 14.5308
+      },
+      {
+        "delta_fairness": 1.0,
+        "jains_fairness_index": 0.986,
+        "min_isolated_coverage_pct": 71.9,
+        "avg_response_time_min": 17.3,
+        "coverage_pct": 90.5,
+        "unmet_demand": 67,
+        "objective_value": 14.5768
+      },
+      {
+        "delta_fairness": 2.2,
+        "jains_fairness_index": 0.986,
+        "min_isolated_coverage_pct": 71.9,
+        "avg_response_time_min": 17.3,
+        "coverage_pct": 90.5,
+        "unmet_demand": 67,
+        "objective_value": 14.6319
+      },
+      {
+        "delta_fairness": 4.0,
+        "jains_fairness_index": 0.986,
+        "min_isolated_coverage_pct": 71.9,
+        "avg_response_time_min": 17.3,
+        "coverage_pct": 90.5,
+        "unmet_demand": 67,
+        "objective_value": 14.7146
+      },
+      {
+        "delta_fairness": 6.0,
+        "jains_fairness_index": 0.986,
+        "min_isolated_coverage_pct": 71.9,
+        "avg_response_time_min": 17.3,
+        "coverage_pct": 90.5,
+        "unmet_demand": 67,
+        "objective_value": 14.8065
+      }
+    ]
+  },
+  "exp_e_uncertainty_envelope": [
+    {
+      "lambda_unc": 0.0,
+      "demand_regime": "Low(0.85x)",
+      "effective_demand": 630,
+      "coverage_pct": 98.9,
+      "unmet_demand": 7,
+      "jains_fairness": 1.0
+    },
+    {
+      "lambda_unc": 0.0,
+      "demand_regime": "Nominal(1.0x)",
+      "effective_demand": 740,
+      "coverage_pct": 97.3,
+      "unmet_demand": 20,
+      "jains_fairness": 0.997
+    },
+    {
+      "lambda_unc": 0.0,
+      "demand_regime": "High(1.25x)",
+      "effective_demand": 926,
+      "coverage_pct": 89.0,
+      "unmet_demand": 102,
+      "jains_fairness": 0.984
+    },
+    {
+      "lambda_unc": 0.35,
+      "demand_regime": "Low(0.85x)",
+      "effective_demand": 682,
+      "coverage_pct": 99.0,
+      "unmet_demand": 7,
+      "jains_fairness": 1.0
+    },
+    {
+      "lambda_unc": 0.35,
+      "demand_regime": "Nominal(1.0x)",
+      "effective_demand": 799,
+      "coverage_pct": 96.1,
+      "unmet_demand": 31,
+      "jains_fairness": 0.994
+    },
+    {
+      "lambda_unc": 0.35,
+      "demand_regime": "High(1.25x)",
+      "effective_demand": 1000,
+      "coverage_pct": 85.5,
+      "unmet_demand": 145,
+      "jains_fairness": 0.975
+    },
+    {
+      "lambda_unc": 0.7,
+      "demand_regime": "Low(0.85x)",
+      "effective_demand": 731,
+      "coverage_pct": 98.1,
+      "unmet_demand": 14,
+      "jains_fairness": 0.998
+    },
+    {
+      "lambda_unc": 0.7,
+      "demand_regime": "Nominal(1.0x)",
+      "effective_demand": 859,
+      "coverage_pct": 92.5,
+      "unmet_demand": 64,
+      "jains_fairness": 0.991
+    },
+    {
+      "lambda_unc": 0.7,
+      "demand_regime": "High(1.25x)",
+      "effective_demand": 1076,
+      "coverage_pct": 81.9,
+      "unmet_demand": 195,
+      "jains_fairness": 0.966
+    }
+  ],
+  "exp_f_warm_start_and_churn": [
+    {
+      "churn_penalty": 0.0,
+      "warm_start": false,
+      "cobyla_iters": 12,
+      "qaoa_rt_ms": 120.0,
+      "qaoa_obj": 11.3485,
+      "classical_obj": 8.6159,
+      "churn_count": 4,
+      "feasible": true
+    },
+    {
+      "churn_penalty": 0.0,
+      "warm_start": true,
+      "cobyla_iters": 8,
+      "qaoa_rt_ms": 88.2,
+      "qaoa_obj": 14.509,
+      "classical_obj": 8.6159,
+      "churn_count": 6,
+      "feasible": true
+    },
+    {
+      "churn_penalty": 1.0,
+      "warm_start": false,
+      "cobyla_iters": 12,
+      "qaoa_rt_ms": 127.7,
+      "qaoa_obj": 21.5047,
+      "classical_obj": 8.6159,
+      "churn_count": 1,
+      "feasible": true
+    },
+    {
+      "churn_penalty": 1.0,
+      "warm_start": true,
+      "cobyla_iters": 8,
+      "qaoa_rt_ms": 96.1,
+      "qaoa_obj": 16.9924,
+      "classical_obj": 8.6159,
+      "churn_count": 5,
+      "feasible": true
+    },
+    {
+      "churn_penalty": 2.5,
+      "warm_start": false,
+      "cobyla_iters": 12,
+      "qaoa_rt_ms": 133.4,
+      "qaoa_obj": 14.1261,
+      "classical_obj": 8.6159,
+      "churn_count": 4,
+      "feasible": true
+    },
+    {
+      "churn_penalty": 2.5,
+      "warm_start": true,
+      "cobyla_iters": 8,
+      "qaoa_rt_ms": 95.7,
+      "qaoa_obj": 14.1261,
+      "classical_obj": 8.6159,
+      "churn_count": 4,
+      "feasible": true
+    }
+  ]
+}

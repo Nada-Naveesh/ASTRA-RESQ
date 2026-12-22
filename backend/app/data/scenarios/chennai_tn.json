@@ -1,0 +1,119 @@
+{
+  "id": "chennai_tn",
+  "name": "Chennai Dense Urban Flood",
+  "short_name": "Chennai, TN",
+  "state": "Tamil Nadu",
+  "district": "Chennai District",
+  "region_type": "Coastal Dense Urban",
+  "center": { "lat": 13.012, "lng": 80.228 },
+  "zoom": 12,
+  "bbox": [12.950, 80.165, 13.080, 80.285],
+  "summary": "Demonstration scenario modeling monsoon urban waterlogging along the Adyar River, Velachery marshland and Pallikaranai basin affecting dense neighborhoods and hospitals.",
+  "historical_context": "Informed by general urban-drainage characteristics of South Chennai flood basins (demonstration only; not an active emergency).",
+  "flood_stage": 1,
+  "sar_acquisition_label": "SYNTHETIC C-BAND VV SAR DEMO RASTER (No live Sentinel-1 pass claimed)",
+  "uncertainty_lambda": 0.35,
+  "is_demo": true,
+  "nodes": [
+    { "id": "B1", "name": "Guindy NDRF Staging", "node_type": "base", "lat": 13.010, "lng": 80.212, "elevation_m": 16 },
+    { "id": "B2", "name": "Teynampet Fire & Relief Hub", "node_type": "base", "lat": 13.041, "lng": 80.250, "elevation_m": 14 },
+    { "id": "B3", "name": "Sholinganallur Depot", "node_type": "base", "lat": 12.956, "lng": 80.236, "elevation_m": 12 },
+    { "id": "Z1", "name": "Velachery Basin", "node_type": "zone", "lat": 12.978, "lng": 80.221, "elevation_m": 5 },
+    { "id": "Z2", "name": "Saidapet Riverfront", "node_type": "zone", "lat": 13.021, "lng": 80.225, "elevation_m": 6 },
+    { "id": "Z3", "name": "Pallikaranai Marsh Edge", "node_type": "zone", "lat": 12.955, "lng": 80.209, "elevation_m": 4 },
+    { "id": "Z4", "name": "Kotturpuram Lowland", "node_type": "zone", "lat": 13.019, "lng": 80.242, "elevation_m": 6 },
+    { "id": "Z5", "name": "T. Nagar Waterlogged Core", "node_type": "zone", "lat": 13.041, "lng": 80.233, "elevation_m": 8 },
+    { "id": "H1", "name": "Adyar Multispecialty Hosp", "node_type": "hospital", "lat": 13.006, "lng": 80.257, "elevation_m": 11, "capacity": 420 },
+    { "id": "H2", "name": "Guindy Trauma Center", "node_type": "hospital", "lat": 13.016, "lng": 80.202, "elevation_m": 17, "capacity": 310 },
+    { "id": "S1", "name": "Anna University Shelter", "node_type": "shelter", "lat": 13.011, "lng": 80.235, "elevation_m": 13, "capacity": 1400 },
+    { "id": "S2", "name": "IIT-M Perimeter Relief Hall", "node_type": "shelter", "lat": 12.991, "lng": 80.238, "elevation_m": 14, "capacity": 900 },
+    { "id": "J1", "name": "Kathipara Flyover", "node_type": "junction", "lat": 13.007, "lng": 80.203, "elevation_m": 19 },
+    { "id": "J2", "name": "Madhya Kailash Junction", "node_type": "junction", "lat": 13.006, "lng": 80.248, "elevation_m": 12 },
+    { "id": "J3", "name": "Velachery Vijayanagar Jct", "node_type": "junction", "lat": 12.975, "lng": 80.229, "elevation_m": 7 }
+  ],
+  "edges": [
+    { "id": "E1", "name": "Saidapet Adyar Bridge", "source": "B1", "target": "Z2", "distance_km": 2.1, "base_speed_kmh": 30, "elevation_m": 8, "road_type": "bridge", "is_bridge": true, "status": "flood_adjacent", "flood_overlap_ratio": 0.28, "risk_factor": 0.36 },
+    { "id": "E2", "name": "Velachery Main Rd (North)", "source": "B1", "target": "Z1", "distance_km": 4.0, "base_speed_kmh": 28, "elevation_m": 6, "road_type": "arterial", "is_bridge": false, "status": "congested", "flood_overlap_ratio": 0.22, "risk_factor": 0.30 },
+    { "id": "E3", "name": "Guindy–Kathipara Elevated", "source": "B1", "target": "J1", "distance_km": 1.3, "base_speed_kmh": 42, "elevation_m": 19, "road_type": "flyover", "is_bridge": true, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E4", "name": "Kathipara–Trauma Access", "source": "J1", "target": "H2", "distance_km": 1.1, "base_speed_kmh": 38, "elevation_m": 17, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.05 },
+    { "id": "E5", "name": "Mount Rd (Anna Salai)", "source": "Z2", "target": "Z5", "distance_km": 2.8, "base_speed_kmh": 30, "elevation_m": 9, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.08, "risk_factor": 0.16 },
+    { "id": "E6", "name": "Teynampet–T.Nagar Rd", "source": "B2", "target": "Z5", "distance_km": 2.0, "base_speed_kmh": 32, "elevation_m": 10, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.05, "risk_factor": 0.12 },
+    { "id": "E7", "name": "Kotturpuram River Bridge", "source": "B2", "target": "Z4", "distance_km": 2.7, "base_speed_kmh": 29, "elevation_m": 8, "road_type": "bridge", "is_bridge": true, "status": "flood_adjacent", "flood_overlap_ratio": 0.25, "risk_factor": 0.34 },
+    { "id": "E8", "name": "Sardar Patel Rd", "source": "Z4", "target": "S1", "distance_km": 1.4, "base_speed_kmh": 35, "elevation_m": 12, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.02, "risk_factor": 0.08 },
+    { "id": "E9", "name": "Guindy–Anna Univ Rd", "source": "B1", "target": "S1", "distance_km": 2.7, "base_speed_kmh": 36, "elevation_m": 14, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.06 },
+    { "id": "E10", "name": "Anna Univ–Madhya Kailash", "source": "S1", "target": "J2", "distance_km": 1.7, "base_speed_kmh": 35, "elevation_m": 13, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.07 },
+    { "id": "E11", "name": "Madhya Kailash–Adyar Hosp", "source": "J2", "target": "H1", "distance_km": 1.1, "base_speed_kmh": 34, "elevation_m": 11, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.06 },
+    { "id": "E12", "name": "OMR–IITM Link", "source": "J2", "target": "S2", "distance_km": 2.3, "base_speed_kmh": 36, "elevation_m": 14, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.06 },
+    { "id": "E13", "name": "Velachery Bypass South", "source": "S2", "target": "J3", "distance_km": 2.4, "base_speed_kmh": 31, "elevation_m": 9, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.12, "risk_factor": 0.18 },
+    { "id": "E14", "name": "Vijayanagar–Velachery Core", "source": "J3", "target": "Z1", "distance_km": 1.1, "base_speed_kmh": 24, "elevation_m": 5, "road_type": "secondary", "is_bridge": false, "status": "flood_adjacent", "flood_overlap_ratio": 0.35, "risk_factor": 0.38 },
+    { "id": "E15", "name": "Sholinganallur–Vijayanagar OMR", "source": "B3", "target": "J3", "distance_km": 2.7, "base_speed_kmh": 38, "elevation_m": 10, "road_type": "highway", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.04, "risk_factor": 0.1 },
+    { "id": "E16", "name": "Pallikaranai Radial Rd", "source": "B3", "target": "Z3", "distance_km": 3.1, "base_speed_kmh": 27, "elevation_m": 5, "road_type": "causeway", "is_bridge": true, "status": "flood_adjacent", "flood_overlap_ratio": 0.40, "risk_factor": 0.44 },
+    { "id": "E17", "name": "Tambaram–Pallikaranai Link", "source": "Z3", "target": "Z1", "distance_km": 3.2, "base_speed_kmh": 25, "elevation_m": 5, "road_type": "secondary", "is_bridge": false, "status": "congested", "flood_overlap_ratio": 0.30, "risk_factor": 0.35 },
+    { "id": "E18", "name": "GST–Kathipara–Velachery Detour", "source": "J1", "target": "Z3", "distance_km": 6.4, "base_speed_kmh": 34, "elevation_m": 11, "road_type": "highway", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.08, "risk_factor": 0.16 },
+    { "id": "E19", "name": "Saidapet–Anna Univ Link", "source": "Z2", "target": "S1", "distance_km": 1.9, "base_speed_kmh": 30, "elevation_m": 9, "road_type": "secondary", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.1, "risk_factor": 0.16 },
+    { "id": "E20", "name": "Teynampet–Madhya Kailash", "source": "B2", "target": "J2", "distance_km": 4.2, "base_speed_kmh": 34, "elevation_m": 13, "road_type": "arterial", "is_bridge": false, "status": "open", "flood_overlap_ratio": 0.0, "risk_factor": 0.08 }
+  ],
+  "flood_polygons": [
+    {
+      "id": "FP1",
+      "name": "Velachery–Pallikaranai Marsh Overflow",
+      "severity": "critical",
+      "stage": 1,
+      "depth_m_est": 1.4,
+      "confidence": 0.84,
+      "coordinates": [
+        [80.200, 12.946], [80.225, 12.948], [80.233, 12.968], [80.227, 12.987],
+        [80.207, 12.984], [80.197, 12.962], [80.200, 12.946]
+      ]
+    },
+    {
+      "id": "FP2",
+      "name": "Adyar Riverbank Surge Corridor",
+      "severity": "severe",
+      "stage": 1,
+      "depth_m_est": 1.1,
+      "confidence": 0.80,
+      "coordinates": [
+        [80.214, 13.025], [80.230, 13.026], [80.248, 13.022], [80.246, 13.013],
+        [80.222, 13.016], [80.211, 13.019], [80.214, 13.025]
+      ]
+    },
+    {
+      "id": "FP3",
+      "name": "Stage-2 Expansion: T. Nagar Ponding",
+      "severity": "severe",
+      "stage": 2,
+      "depth_m_est": 0.9,
+      "confidence": 0.72,
+      "coordinates": [
+        [80.224, 13.047], [80.242, 13.046], [80.244, 13.034], [80.225, 13.034], [80.224, 13.047]
+      ]
+    }
+  ],
+  "zones": [
+    { "id": "Z1", "name": "Velachery Basin", "node_id": "Z1", "lat": 12.978, "lng": 80.221, "severity": "critical", "base_population": 19200, "exposed_ratio": 0.52, "base_demand": 230, "priority": 5, "vulnerable_ratio": 0.30, "uncertainty": 0.22, "isolation_index": 0.42, "terrain": "urban", "preferred_types": ["boat", "rescue_team", "medical_unit"], "description": "Dense apartment cluster sitting in natural drainage depression." },
+    { "id": "Z2", "name": "Saidapet Riverfront", "node_id": "Z2", "lat": 13.021, "lng": 80.225, "severity": "high", "base_population": 12400, "exposed_ratio": 0.44, "base_demand": 155, "priority": 4, "vulnerable_ratio": 0.33, "uncertainty": 0.19, "isolation_index": 0.30, "terrain": "riverine", "preferred_types": ["boat", "rescue_team"], "description": "Low-lying Adyar riverbank dwellings with recurring bridge congestion." },
+    { "id": "Z3", "name": "Pallikaranai Marsh Edge", "node_id": "Z3", "lat": 12.955, "lng": 80.209, "severity": "critical", "base_population": 10800, "exposed_ratio": 0.49, "base_demand": 170, "priority": 5, "vulnerable_ratio": 0.29, "uncertainty": 0.28, "isolation_index": 0.56, "terrain": "coastal", "preferred_types": ["boat", "supply_unit", "rescue_team"], "description": "Marshland perimeter prone to prolonged standing water and cut-off feeder streets." },
+    { "id": "Z4", "name": "Kotturpuram Lowland", "node_id": "Z4", "lat": 13.019, "lng": 80.242, "severity": "high", "base_population": 8900, "exposed_ratio": 0.37, "base_demand": 115, "priority": 3, "vulnerable_ratio": 0.26, "uncertainty": 0.17, "isolation_index": 0.25, "terrain": "urban", "preferred_types": ["medical_unit", "rescue_team"], "description": "Urban residential pocket close to Adyar channel and Anna University shelter." },
+    { "id": "Z5", "name": "T. Nagar Waterlogged Core", "node_id": "Z5", "lat": 13.041, "lng": 80.233, "severity": "moderate", "base_population": 13500, "exposed_ratio": 0.28, "base_demand": 105, "priority": 3, "vulnerable_ratio": 0.24, "uncertainty": 0.16, "isolation_index": 0.18, "terrain": "urban", "preferred_types": ["supply_unit", "medical_unit"], "description": "Commercial and residential hub with moderate drainage backup." }
+  ],
+  "resources": [
+    { "id": "R1", "name": "TN-SDRF Boat Alpha", "resource_type": "boat", "capacity": 190, "speed_factor": 1.0, "available": true, "base_node_id": "B1", "home_label": "Guindy Staging", "compatible_terrains": ["urban", "riverine", "coastal"] },
+    { "id": "R2", "name": "Urban Rescue Squad Beta", "resource_type": "rescue_team", "capacity": 150, "speed_factor": 1.06, "available": true, "base_node_id": "B1", "home_label": "Guindy Staging", "compatible_terrains": ["urban", "riverine"] },
+    { "id": "R3", "name": "Coastal Boat Unit Gamma", "resource_type": "boat", "capacity": 175, "speed_factor": 1.02, "available": true, "base_node_id": "B3", "home_label": "Sholinganallur Depot", "compatible_terrains": ["urban", "coastal", "riverine"] },
+    { "id": "R4", "name": "Mobile Medical Delta", "resource_type": "medical_unit", "capacity": 125, "speed_factor": 1.12, "available": true, "base_node_id": "B2", "home_label": "Teynampet Hub", "compatible_terrains": ["urban", "riverine"] },
+    { "id": "R5", "name": "Relief Supply Convoy Echo", "resource_type": "supply_unit", "capacity": 145, "speed_factor": 0.94, "available": true, "base_node_id": "B2", "home_label": "Teynampet Hub", "compatible_terrains": ["urban", "coastal"] },
+    { "id": "R6", "name": "OMR Rescue Team Foxtrot", "resource_type": "rescue_team", "capacity": 135, "speed_factor": 1.04, "available": true, "base_node_id": "B3", "home_label": "Sholinganallur Depot", "compatible_terrains": ["urban", "coastal"] }
+  ],
+  "disruption_presets": [
+    { "id": "p_block_velachery_core", "label": "Block Vijayanagar–Velachery Core", "description": "Simulates deep inundation severing the primary southern entry to Velachery Basin, forcing R3 & R6 to reroute around the marshland.", "action_type": "block_road", "payload": { "edge_id": "E14", "note": "Standing water >1.2m closed Velachery core access (SIMULATED)" } },
+    { "id": "p_block_saidapet", "label": "Block Saidapet Adyar Bridge", "description": "Simulates bridge closure over Adyar River, forcing alternative arterial routing via Anna University.", "action_type": "block_road", "payload": { "edge_id": "E1", "note": "River surge submerged bridge deck (SIMULATED)" } },
+    { "id": "p_stage2_chennai", "label": "Expand Flood to Stage 2", "description": "Extends urban ponding into T. Nagar core and intensifies Velachery demand.", "action_type": "expand_flood", "payload": { "stage": 2 } }
+  ],
+  "datasets": [
+    { "id": "DS1", "category": "Satellite Imagery", "source": "Copernicus Data Space (Reference Schema)", "dataset_name": "Sentinel-1 C-Band VV SAR Demo Pair", "data_type": "Synthetic GeoGrid (dB)", "timestamp": "Demo Baseline (Not Live)", "provenance": "SIMULATED", "processing_status": "Otsu/Log-Ratio Change Detection Executed", "reliability_score": 0.78, "limitations": "Synthetic demonstration raster; no live Copernicus ingestion claimed.", "url": "https://dataspace.copernicus.eu/" },
+    { "id": "DS2", "category": "Road Network", "source": "OpenStreetMap / Regional Tactical Graph", "dataset_name": "South Chennai Arterial Network (15 nodes, 20 links)", "data_type": "GeoJSON / NetworkX Graph", "timestamp": "Demo Snapshot", "provenance": "SIMULATED", "processing_status": "Validated & Routable", "reliability_score": 0.80, "limitations": "Simplified arterial topology for tactical decision demo." },
+    { "id": "DS3", "category": "Population & Exposure", "source": "WorldPop / GHSL (Reference Methodology)", "dataset_name": "Simulated Urban Ward Population Estimates", "data_type": "Estimated Tabular", "timestamp": "Demo Snapshot", "provenance": "ESTIMATED", "processing_status": "Aggregated by Emergency Zone", "reliability_score": 0.72, "limitations": "Placeholder values calibrated for demonstration, not census counts.", "url": "https://www.worldpop.org/" },
+    { "id": "DS4", "category": "Emergency Resources", "source": "Demo Coordinator Input", "dataset_name": "State Boats, Rescue, Medical & Supply Fleet", "data_type": "Structured JSON", "timestamp": "Editable Live in Session", "provenance": "USER-REPORTED", "processing_status": "Active in QUBO Constraints", "reliability_score": 0.85, "limitations": "Simulated unit counts and capacities." }
+  ]
+}
