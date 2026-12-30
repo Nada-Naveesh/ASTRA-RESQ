@@ -35,13 +35,4 @@ npx vite --port 5173
 ```
 Open: `http://localhost:5173`
 
-## 3–5 Minute Live Demo Script
-1. Open **Overview** — show the India map, Problem / Solution / Differentiator, and pre-executed Vijayawada baseline.
-2. Switch to **Flood Intelligence** — show synthetic Pre/Post SAR backscatter & Otsu flood mask metrics.
-3. Open **Impact Assessment** — highlight uncertainty-adjusted demand and flood-adjacent road caution (not falsely claimed blocked).
-4. Open **Resource Allocation** — review team/boat assignments and Jain fairness index.
-5. Open **Resilience Replay** — click **Block Budameru Canal Causeway** (or click the road directly on the map). Show the dashed previous plan vs. solid revised routes, changed assignments, and causal explanations. Run **Stress Test**.
-6. Open **Quantum Optimization** — explain the QUBO/Ising equation, circuit schematic, AerSimulator bitstring histogram, COBYLA convergence, and honest QAOA vs. Classical table.
-7. Switch scenario dropdown to **Assam (Brahmaputra)** to prove national scalability and isolated char island fairness.
-8. Click **PDF Report** in the header to download the structured decision brief.
-9. Click **Reset** to return cleanly to baseline.
+
